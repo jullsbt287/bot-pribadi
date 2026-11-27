@@ -1,0 +1,2 @@
+# bot-pribadi
+bota wa
